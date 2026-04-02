@@ -45,12 +45,15 @@ NettuxPure_StarterRoom_EventScript_ChosenStarterCheck::
 NettuxPure_StarterRoom_EventScript_ChooseStarterPrompt::
         msgbox NettuxPure_StarterRoom_Text_ChooseStarter, MSGBOX_DEFAULT
         closemessage
-        applymovement OBJ_EVENT_ID_PLAYER, NettuxPure_StarterRoom_Movement_ToStarterTable
+        applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkUp
         waitmovement 0
         end
 
 NettuxPure_StarterRoom_Text_ChooseStarter:
         .string "You haven't chosen a starter!$"
+
+NettuxPure_StarterRoom_Text_TryBattle:
+        .string "Lets try a quick battle!$"  
 
 NettuxPure_StarterRoom_Movement_ToStarterTable:
         face_down
@@ -191,9 +194,13 @@ NettuxPure_StarterRoom_InitialiseGame::
         giveitem ITEM_INFINITE_RARE_CANDY
         giveitem ITEM_INFINITE_EXP_CANDY
         closemessage
-        trainerbattle_no_intro TRAINER_NETTUX_PROF_OAK, NettuxPure_Wild00_Text_RedDefeat
+        msgbox NettuxPure_StarterRoom_EventScript_ChosenStarterCheck, MSGBOX_NPC
+        trainerbattle_no_intro TRAINER_NETTUX_PROF_OAK, NettuxPure_StarterRoom_Text_WellDone
         goto Nettux_RandomWildMon
         end
+
+NettuxPure_StarterRoom_Text_WellDone:
+        .string "Well done!$"
 
 NettuxPure_StarterRoom_Text_YoullTakeThisOne:
         .string "You know how to pick a good one.\p"

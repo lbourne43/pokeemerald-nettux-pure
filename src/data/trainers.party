@@ -82,7 +82,6 @@ Double Battle: No
 
 /*
 Starter Selection: chimchar, turtwig, piplup
-Encounters: phanpy, starly, maschiff, skorupi, timburr, shinx, jigglypuff, drifloon, rolycoly, snover
 */
 
 === TRAINER_NETTUX_PROF_OAK ===
@@ -119,6 +118,10 @@ Ability: Rivalry
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - False Swipe
 
+/*
+Encounters: phanpy, starly, maschiff, skorupi, timburr, shinx, wooper-paldea, sandile, rolycoly, hoothoot
+*/
+
 === TRAINER_RED ===
 Name: RED
 Class: Rival
@@ -147,6 +150,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunder Wave
 - Quick Attack
 
+/*
+Encounters: geodude, mareep, machop, ekans, zubat, sentret, ralts, taillow, sandshrew, whismur, mankey, magnemite
+*/
+
 === TRAINER_TIANA ===
 Name: BLUE
 Class: Rival
@@ -166,15 +173,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tail Whip
 - Work Up
 - Bite
-
-Abra
-Ability: Inner Focus
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Confusion
-- Thunder Wave
-- Encore
-- Taunt
 
 Pidgey
 Ability: Big Pecks
@@ -228,7 +226,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rage
 
 /*
-Encounters: spinarak, weedle, ledyba, taillow, rowlet, sudowoodo, shroomish, zubat, ekans, nidoran
+Encounters: spinarak, weedle, ledyba, taillow, rowlet, sudowoodo, shroomish, zubat, ekans, nidoran, seedot
 */
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
@@ -302,7 +300,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Agility
 
 /*
-Encounters: shroomish, nymble, ralts, bellsprout, pidgey, pikachu, hoothoot, taillow, spinarak, weedle
+Encounters: shroomish, nymble, ralts, bellsprout, pidgey, pikachu, hoothoot, taillow, spinarak, weedle, nidoran
 */
 
 === TRAINER_LEAF ===
@@ -349,7 +347,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Magical Leaf
 
 /*
-Encounters: spinarak, pikachu, eevee, weedle, rattata, cyndaquil, pidgey, ralts, diglett, whismur
+Encounters: spinarak, pikachu, eevee, weedle, rattata, cyndaquil, pidgey, ralts, diglett, whismur, geodude, magnemite
 */
 
 === TRAINER_JOSE ===
@@ -394,7 +392,7 @@ Nature: Timid
 - Charm
 
 /*
-Encounters: marill, lotad, wingull, ekans, mankey, whismur, bulbasaur, purrloin, stunky, nidoran
+Encounters: marill, lotad, wingull, ekans, mankey, whismur, bulbasaur, purrloin, stunky, nidoran, geodude
 */
 
 === TRAINER_ROXANNE_1 ===
@@ -447,7 +445,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Charm
 
 /*
-Encounters: tyrunt, larvitar, nacli, shieldon
+Encounters: tyrunt, larvitar, nacli, shieldon, aron, onix
 */
 
 === TRAINER_MIKE_1 ===
@@ -498,7 +496,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Harden
 
 /*
-Encounters: hatenna, zubat, makuhita, fennekin, mimikyu, fletchling, stunky, doduo, weedle, ekans
+Encounters: hatenna, zubat, makuhita, fennekin, mimikyu, fletchling, stunky, doduo, weedle, ekans, grimer, croagunk
 */
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
@@ -540,7 +538,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Screech
 
 /*
-Encounters: gastly, geodude-alola, meditite, chikorita, mimikyu, wingull, stunky, sentret, karrablast, ekans
+Encounters: gastly, geodude-alola, meditite, chikorita, mimikyu, wingull, stunky, sentret, karrablast, ekans, machop, zubat
 */
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
@@ -638,7 +636,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bulk Up
 
 /*
-Encounters: wattrel, wingull, fletchling, slowpoke, clefairy, abra, poliwag, totodile, aron, phanpy
+Encounters: wattrel, wingull, fletchling, slowpoke, clefairy, abra, poliwag, totodile, aron, phanpy, buizel, chinchou
 Water Encounters: magikarp, tentacool, staryu, feebas, omanyte
 */
 
@@ -699,7 +697,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Icy Wind
 
 /*
-Encounters: gastly, aron, mawile, makuhita, meditite, swinub, sableye, geodude, zubat, fuecoco
+Encounters: gastly, aron, mawile, makuhita, meditite, swinub, sableye, geodude, zubat, fuecoco, snorunt, spheal
 Water Encounters: magikarp, tentacool, shellos, feebas, horsea
 */
 
@@ -762,7 +760,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack
 
 /*
-Encounters: tyrogue, riolu, sneasel-hisui, flamigo
+Encounters: tyrogue, riolu, sneasel-hisui, flamigo, mienfoo, scraggy
 */
 
 === TRAINER_HUEY ===
@@ -822,7 +820,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bulk Up
 
 /*
-Encounters: mudbray, phanpy, swinub, diglett, cubone, numel, wooper-paldea, trapinch, sandshrew, drilbur
+Encounters: mudbray, phanpy, swinub, diglett, cubone, numel, wooper-paldea, trapinch, sandshrew, drilbur, gligar, rhyhorn
 Water Encounters: barboach, corphish, shellos, palpitoad, horsea
 */
 
@@ -905,7 +903,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Mud Shot
 
 /*
-Encounters: diglett, growlithe, mareep, roselia, froakie, wattrel, krabby, bellsprout, poochyena, squirtle
+Encounters: diglett, growlithe, mareep, roselia, froakie, wattrel, krabby, bellsprout, poochyena, squirtle, magnemite, electrike
 Water Encounters: carvanha, corphish, shellos, feebas, horsea
 */
 
@@ -1032,7 +1030,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack
 
 /*
-Encounters: mareep, wattrel, diglett, cubone, ponyta, oddish, snivy, joltik, marill
+Encounters: mareep, wattrel, diglett, cubone, ponyta, oddish, snivy, joltik, marill, toxel, voltorb
 Water Encounters: chinchou, - staryu, magikarp, - carvanha, shellder
 */
 
@@ -1093,7 +1091,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunder Wave
 
 /*
-Encounters: voltorb, mareep, pikachu, eevee, magnemite, scorbunny, shinx, electabuzz, koffing, scyther
+Encounters: voltorb, mareep, pikachu, eevee, magnemite, scorbunny, shinx, electabuzz, koffing, scyther, magmar, grimer
 Water Encounters: sobble, carvanha, shellos, feebas, horsea
 */
 
@@ -1150,7 +1148,7 @@ Nature: Timid
 - Calm Mind
 
 /*
-Encounters: scyther, pinsir, drilbur, sandile, numel, axew, heracross, phanpy, abra, togedemaru
+Encounters: scyther, pinsir, drilbur, sandile, numel, axew, heracross, phanpy, abra, togedemaru, gible
 */
 
 === TRAINER_WATTSON_1 ===
@@ -1216,7 +1214,7 @@ Nature: Timid
 - Snarl
 
 /*
-Encounters: helioptile, toxel, voltorb-hisui, blitzle
+Encounters: helioptile, toxel, voltorb-hisui, blitzle, magnemite, chinchou
 */
 
 === TRAINER_BRYAN ===
@@ -1286,7 +1284,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Roost
 
 /*
-Encounters: trapinch, karrablast, sandile, numel, cubone, cacnea, onix, geodude, sudowoodo, nidoran
+Encounters: trapinch, karrablast, sandile, numel, cubone, cacnea, onix, geodude, sudowoodo, nidoran, gible
 Water Encounters: magikarp, shellder, psyduck, wooper, qwilfish-hisui
 */
 
@@ -1416,7 +1414,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 /*
-Encounters: abra, karrablast, diglett, numel, ponyta, treecko, rhyhorn, geodude, sudowoodo, nidoran
+Encounters: abra, karrablast, diglett, numel, ponyta, treecko, rhyhorn, geodude, sudowoodo, nidoran, baltoy
 */
 
 === TRAINER_BERNIE_1 ===
@@ -3708,7 +3706,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 
 /*
-Encounters: beldum, sneasel-hisui, gastly, gholdengo, drilbur, honedge, karrablast, pawniard, nidoran, skorupi
+Encounters: beldum, sneasel-hisui, gastly, gholdengo, drilbur, honedge, karrablast, pawniard, nidoran, skorupi, togedemaru
 */
 
 === TRAINER_RED_3 ===
@@ -3873,7 +3871,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sing
 
 /*
-Encounters: cottonee, tinkatink, impidimp, hatenna
+Encounters: cottonee, tinkatink, impidimp, hatenna, mawile, bronzor
 */
 
 === TRAINER_OLIVIA ===

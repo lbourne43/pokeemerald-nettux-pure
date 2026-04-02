@@ -1,6 +1,5 @@
 /* 
 Starter Selection: chimchar, turtwig, piplup
-Encounters: phanpy, starly, maschiff, skorupi, timburr, shinx, jigglypuff, drifloon, rolycoly, snover
 */
 
 === TRAINER_NETTUX_PROF_OAK ===
@@ -37,6 +36,10 @@ Ability: Rivalry
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - False Swipe
 
+/*
+Encounters: phanpy, starly, maschiff, skorupi, timburr, shinx, wooper-paldea, sandile, rolycoly, hoothoot
+*/
+
 === TRAINER_RED ===
 Name: RED
 Class: Rival
@@ -65,6 +68,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunder Wave
 - Quick Attack
 
+/*
+Encounters: phanpy, starly, maschiff, skorupi, timburr, shinx, wooper-paldea, sandile, rolycoly, hoothoot
+*/
+
 === TRAINER_TIANA ===
 Name: BLUE
 Class: Rival
@@ -84,15 +91,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tail Whip
 - Work Up
 - Bite
-
-Abra
-Ability: Inner Focus
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
-- Confusion
-- Thunder Wave
-- Encore
-- Taunt
 
 Pidgey
 Ability: Big Pecks
