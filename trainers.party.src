@@ -363,7 +363,7 @@ Difficulty: Hard
 
 Swablu @ Wacan Berry
 Level: 20
-Ability: Mold Breaker  
+Ability: Natural Cure
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 Nature: Jolly  
 - Tailwind
@@ -373,7 +373,7 @@ Nature: Jolly
 
 Roselia @ Big Root
 Level: 20
-Ability: Natural Cure
+Ability: Poison Point
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Timid
 - Toxic Spikes
@@ -554,7 +554,7 @@ Difficulty: Hard
 
 Swellow @ Flame Orb
 Level: 25
-Ability: Natural Cure
+Ability: Guts
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Facade
 - Quick Attack
@@ -601,7 +601,7 @@ Difficulty: Hard
 
 Swellow @ Flame Orb
 Level: 25
-Ability: Natural Cure
+Ability: Guts
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Facade
 - Quick Attack
@@ -774,50 +774,50 @@ AI: nettux
 Difficulty: Hard
 /* Location: Gauntlet 7 */
 
-Politoed @ Damp Rock
-Ability: Drizzle
-Level: 36
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Surf
-- Rain Dance
-- Hypnosis
-- Perish Song
+Tentacruel @ Focus Sash  
+Ability: Liquid Ooze  
+Level: 36  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Surf  
+- Sludge Bomb  
+- Ice Beam  
+- Toxic Spikes  
 
-Ludicolo @ Mystic Water
-Ability: Swift Swim
-Level: 36
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Surf
-- Giga Drain
-- Ice Beam
-- Rain Dance
+Gyarados @ Wacan Berry  
+Ability: Intimidate  
+Level: 36  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Dragon Dance  
+- Waterfall  
+- Ice Fang  
+- Earthquake  
 
-Starmie @ Twisted Spoon
-Ability: Natural Cure
-Level: 36
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Surf
-- Psychic
-- Recover
-- Ice Beam
+Starmie @ Twisted Spoon  
+Ability: Natural Cure  
+Level: 36  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Surf  
+- Psychic  
+- Recover  
+- Ice Beam  
 
-Togekiss @ Wacan Berry
-Ability: Serene Grace
-Level: 36
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Air Slash
-- Water Pulse
-- Thunder Wave
-- Roost
+Togekiss @ Leftovers  
+Ability: Serene Grace  
+Level: 36  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Air Slash  
+- Thunder Wave  
+- Flamethrower  
+- Roost  
 
-Toxicroak @ Black Sludge
-Ability: Dry Skin
-Level: 36
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Drain Punch
-- Poison Jab
-- Sucker Punch
-- Bulk Up
+Toxicroak @ Black Sludge  
+Ability: Dry Skin  
+Level: 36  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Drain Punch  
+- Poison Jab  
+- Sucker Punch  
+- Bulk Up  
 
 /* 
 Encounters: mudbray, phanpy, swinub, diglett, cubone, numel, wooper-paldea, trapinch, sandshrew, drilbur, gligar, rhyhorn
@@ -836,7 +836,7 @@ Difficulty: Hard
 /* Location: Team Aqua Museum */
 /* Double battle with GRUNT_MUSEUM_2 */
 
-Golbat
+Golbat @ Focus Sash
 Level: 35
 Ability: Inner Focus
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -845,7 +845,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Wing Attack
 - Confuse Ray
 
-Haunter
+Haunter @ Black Sludge
 Level: 35
 Ability: Levitate
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -854,7 +854,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Icy Wind
 - Venoshock
 
-Sharpedo
+Sharpedo @ Life Orb
 Level: 35
 Ability: Speed Boost
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -875,7 +875,7 @@ Difficulty: Hard
 /* Location: Team Aqua Museum */
 /* Double battle with GRUNT_MUSEUM_1 */
 
-Tentacruel
+Tentacruel @ Shuca Berry
 Level: 35
 Ability: Liquid Ooze
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -884,7 +884,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Water Pulse
 - Acid Armor
 
-Ariados
+Ariados @ Scope Lens
 Level: 35
 Ability: Swarm
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -893,7 +893,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Toxic Thread
 - Shadow Sneak
 
-Quagsire
+Quagsire @ Rindo Berry
 Level: 35
 Ability: Water Absorb
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
@@ -928,7 +928,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack  
 - Roost  
 
-Swampert @ Soft Sand  
+Swampert @ Rindo Berry
 Level: 40  
 Ability: Torrent  
 Nature: Adamant  
@@ -938,9 +938,9 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Strength  
 - Rock Tomb  
 
-Sceptile @ Miracle Seed  
+Sceptile @ Focus Sash
 Level: 40  
-Ability: Overgrow  
+Ability: Unburden  
 Nature: Jolly  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Leaf Blade  
@@ -948,9 +948,9 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack  
 - Pursuit  
 
-Blaziken @ Charcoal  
+Blaziken @ Life Orb
 Level: 40  
-Ability: Blaze  
+Ability: Speed Boost  
 Nature: Adamant  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Flame Charge  
@@ -958,15 +958,15 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Slide  
 - Bulk Up  
 
-Manectric @ Magnet  
+Manectric @ Choice Scarf
 Level: 40  
 Ability: Static  
 Nature: Timid  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Discharge  
-- Thunder Wave  
+- Volt Switch
 - Flamethrower  
-- Quick Attack  
+- Switcheroo
 
 === TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
 Name: BRENDAN
@@ -989,7 +989,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack  
 - Roost  
 
-Swampert @ Soft Sand  
+Swampert @ Rindo Berry
 Level: 40  
 Ability: Torrent  
 Nature: Adamant  
@@ -999,9 +999,9 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Strength  
 - Rock Tomb  
 
-Sceptile @ Miracle Seed  
+Sceptile @ Focus Sash
 Level: 40  
-Ability: Overgrow  
+Ability: Unburden
 Nature: Jolly  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Leaf Blade  
@@ -1009,9 +1009,9 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack  
 - Pursuit  
 
-Blaziken @ Charcoal  
+Blaziken @ Life Orb
 Level: 40 
-Ability: Blaze  
+Ability: Speed Boost
 Nature: Adamant  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Flame Charge  
@@ -1019,15 +1019,15 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Slide  
 - Bulk Up  
 
-Manectric @ Magnet  
+Manectric @ Choice Scarf 
 Level: 40
 Ability: Static  
 Nature: Timid  
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
 - Discharge  
-- Thunder Wave  
+- Volt Switch
 - Flamethrower  
-- Quick Attack  
+- Switcheroo
 
 /*
 Encounters: mareep, wattrel, diglett, cubone, ponyta, oddish, snivy, joltik, marill, toxel, voltorb
@@ -1045,50 +1045,55 @@ AI: nettux
 Difficulty: Hard
 /* Location: Gauntlet 9 */
 
-Kangaskhan @ Silk Scarf
-Ability: Early Bird
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Body Slam
-- Crunch
-- Fake Out
-- Double-Edge
+Kangaskhan @ Silk Scarf  
+Ability: Early Bird  
+Level: 44  
+Nature: Adamant  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Body Slam  
+- Crunch  
+- Fake Out  
+- Double-Edge  
 
-Nidoking @ Life Orb
-Ability: Sheer Force
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Earth Power
-- Sludge Bomb
-- Ice Beam
-- Thunderbolt
+Nidoking @ Life Orb  
+Ability: Sheer Force  
+Level: 44  
+Nature: Timid  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Earth Power  
+- Sludge Bomb  
+- Ice Beam  
+- Thunderbolt  
 
-Persian @ Kings Rock
-Ability: Technician
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Fake Out
-- Bite
-- U-turn
-- Screech
+Persian @ Black Glasses
+Ability: Technician  
+Level: 44  
+Nature: Jolly  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Fake Out  
+- Bite  
+- U-turn  
+- Screech  
 
-Tauros Paldea Blaze @ Charcoal
-Ability: Intimidate
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Flame Charge
-- Close Combat
-- Raging Bull
-- Work Up
+Tauros-Paldea-Blaze @ Charcoal  
+Ability: Intimidate  
+Level: 44  
+Nature: Jolly  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Flame Charge  
+- Close Combat  
+- Raging Bull  
+- Work Up  
 
-Jolteon @ Magnet
-Ability: Volt Absorb
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Thunderbolt
-- Shadow Ball
-- Quick Attack
-- Thunder Wave
+Jolteon @ Magnet  
+Ability: Volt Absorb  
+Level: 44  
+Nature: Timid  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Thunderbolt  
+- Shadow Ball  
+- Quick Attack  
+- Thunder Wave  
 
 /*
 Encounters: voltorb, mareep, pikachu, eevee, magnemite, scorbunny, shinx, electabuzz, koffing, scyther, magmar, grimer
@@ -1218,70 +1223,76 @@ Encounters: helioptile, toxel, voltorb-hisui, blitzle, magnemite, chinchou
 */
 
 === TRAINER_BRYAN ===
-Name: BRYAN
-Class: Ruin Maniac
-Pic: Ruin Maniac
+Name: BROCK
+Class: Leader
+Pic: Leader Brock Frlg
 Gender: Male
-Music: Hiker
+Music: Intense
 Double Battle: No
 AI: nettux
 Difficulty: Hard
 /* Location: Gauntlet 10 */
 
-Crobat @ Black Sludge
-Ability: Inner Focus
-Level: 44
-Tera Type: Steel
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Cross Poison
-- Air Slash
-- Roost
-- U-turn
+Crobat @ Black Sludge  
+Ability: Inner Focus  
+Level: 44  
+Tera Type: Steel  
+Nature: Jolly  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Cross Poison  
+- Air Slash  
+- Roost  
+- U-turn  
 
-Steelix @ Steelixite
-Ability: Sturdy
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Iron Tail
-- Earthquake
-- Rock Slide
-- Curse
+Steelix @ Steelixite  
+Ability: Sturdy  
+Level: 44  
+Nature: Careful  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Iron Tail  
+- Earthquake  
+- Rock Slide  
+- Curse  
 
-Excadrill @ Soft Sand
-Ability: Sand Rush
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Earthquake
-- Rock Slide
-- Swords Dance
-- Rapid Spin
+Excadrill @ Soft Sand  
+Ability: Sand Rush  
+Level: 44  
+Nature: Jolly  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Earthquake  
+- Rock Slide  
+- Swords Dance  
+- Rapid Spin  
 
-Ninetales @ Safety Goggles
-Ability: Flash Fire
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Flamethrower
-- Will-O-Wisp
-- Confuse Ray
-- Hex
+Ninetales @ Safety Goggles  
+Ability: Flash Fire  
+Level: 44  
+Nature: Timid  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Flamethrower  
+- Will-O-Wisp  
+- Confuse Ray  
+- Hex  
 
-Golem @ Hard Stone
-Ability: Sturdy
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Stone Edge
-- Earthquake
-- Explosion
-- Stealth Rock
+Golem @ Hard Stone  
+Ability: Sturdy  
+Level: 44  
+Nature: Adamant  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Stone Edge  
+- Earthquake  
+- Explosion  
+- Stealth Rock  
 
-Aerodactyl @ Sharp Beak
-Ability: Pressure
-Level: 44
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rock Slide
-- Aerial Ace
-- Crunch
-- Roost
+Aerodactyl @ Sharp Beak  
+Ability: Pressure  
+Level: 44  
+Nature: Jolly  
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe  
+- Rock Slide  
+- Aerial Ace  
+- Crunch  
+- Roost  
 
 /*
 Encounters: trapinch, karrablast, sandile, numel, cubone, cacnea, onix, geodude, sudowoodo, nidoran, gible
@@ -1302,6 +1313,7 @@ Difficulty: Hard
 Swellow @ Flame Orb
 Level: 40
 Ability: Guts
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Brave Bird
 - Facade
@@ -1311,6 +1323,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Linoone @ Focus Sash
 Level: 40
 Ability: Pickup
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Headbutt
 - Shadow Claw
@@ -1320,11 +1333,13 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Pawmo @ Magnet
 Level: 40
 Ability: Volt Absorb
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunder Punch
 - Close Combat
 - Fake Out
 - U-Turn
+
 
 === TRAINER_VICTORIA ===
 Name: VICTORIA
@@ -1340,6 +1355,7 @@ Difficulty: Hard
 Milotic @ Leftovers
 Level: 40
 Ability: Marvel Scale
+Nature: Bold
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Scald
 - Recover
@@ -1349,11 +1365,13 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Togekiss @ Focus Sash
 Level: 40
 Ability: Serene Grace
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Air Slash
 - Thunder Wave
 - Roost
 - Dazzling Gleam
+
 
 === TRAINER_VIVI ===
 Name: VIVI
@@ -1369,6 +1387,7 @@ Difficulty: Hard
 Azumarill @ Sitrus Berry
 Level: 41
 Ability: Huge Power
+Nature: Adamant
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Aqua Jet
 - Play Rough
@@ -1378,6 +1397,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Breloom @ Toxic Orb
 Level: 41
 Ability: Poison Heal
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Spore
 - Mach Punch
@@ -1387,11 +1407,13 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Camerupt @ Leftovers
 Level: 41
 Ability: Solid Rock
+Nature: Modest
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earth Power
 - Flamethrower
 - Rock Slide
 - Stealth Rock
+
 
 === TRAINER_VICKY ===
 Name: VICKY
@@ -1407,6 +1429,7 @@ Difficulty: Hard
 Medicham @ Medichamite
 Level: 42
 Ability: Pure Power
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Jump Kick
 - Zen Headbutt
@@ -1431,6 +1454,7 @@ Difficulty: Hard
 Ninetales @ Heat Rock
 Ability: Drought
 Level: 46
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Will-O-Wisp
@@ -1440,6 +1464,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Arcanine-Hisui @ Charcoal
 Ability: Rock Head
 Level: 46
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flare Blitz
 - Rock Slide
@@ -1449,6 +1474,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Rapidash-Galar @ Leftovers
 Ability: Pastel Veil
 Level: 46
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Play Rough
 - Mystical Fire
@@ -1458,6 +1484,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Heliolisk @ Wise Glasses
 Ability: Solar Power
 Level: 46
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Hyper Voice
@@ -1467,6 +1494,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Scovillain @ Life Orb
 Ability: Chlorophyll
 Level: 46
+Nature: Modest
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Solar Beam
@@ -1683,6 +1711,7 @@ Difficulty: Hard
 Froslass @ Focus Sash
 Ability: Snow Cloak
 Level: 55
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ice Beam
 - Shadow Ball
@@ -1693,6 +1722,7 @@ Gengar @ Spell Tag
 Ability: Cursed Body
 Level: 55
 Tera Type: Ghost
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Sludge Bomb
@@ -1702,6 +1732,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Banette @ Banettite
 Ability: Frisk
 Level: 55
+Nature: Adamant
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Claw
 - Sucker Punch
@@ -1711,6 +1742,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Mimikyu @ Life Orb
 Ability: Disguise
 Level: 55
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Play Rough
 - Shadow Claw
@@ -1720,6 +1752,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Aegislash @ Leftovers
 Ability: Stance Change
 Level: 55
+Nature: Quiet
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - King's Shield
 - Shadow Ball
@@ -1729,6 +1762,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Arbok @ Black Sludge
 Ability: Intimidate
 Level: 55
+Nature: Careful
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Poison Jab
 - Crunch
@@ -1753,6 +1787,7 @@ Mugshot: Green
 
 Espeon @ Choice Specs
 Level: 55
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Dazzling Gleam
@@ -1763,6 +1798,7 @@ Pikachu @ Light Ball
 Level: 55
 Ability: Lightning Rod
 Tera Type: Water
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 - Thunderbolt
@@ -1772,6 +1808,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Charizard @ Charizardite X
 Level: 55
 Ability: Solar Power
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 - Dragon Claw
@@ -1781,6 +1818,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Blastoise @ Rindo Berry
 Level: 55
 Ability: Torrent
+Nature: Naive
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shell Smash
 - Rapid Spin
@@ -1790,6 +1828,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Venusaur @ Wide Lens
 Level: 55
 Ability: Chlorophyll
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leaf Storm
 - Sleep Powder
@@ -1881,6 +1920,7 @@ Difficulty: Hard
 Pincurchin @ Terrain Extender
 Ability: Electric Surge
 Level: 55
+Nature: Calm
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Scald
@@ -1891,6 +1931,7 @@ Raichu-Alola @ Magnet
 Ability: Surge Surfer
 Level: 55
 Tera Type: Electric
+Nature: Timid
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Psychic
@@ -1900,6 +1941,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Rotom-Wash @ Leftovers
 Ability: Levitate
 Level: 55
+Nature: Bold
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hydro Pump
 - Volt Switch
@@ -1909,6 +1951,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Flygon @ Soft Sand
 Ability: Levitate
 Level: 55
+Nature: Jolly
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earthquake
 - Dragon Claw
@@ -1918,6 +1961,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ampharos @ Ampharosite
 Ability: Static
 Level: 55
+Nature: Modest
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Dragon Pulse
@@ -2407,6 +2451,7 @@ Difficulty: Hard
 Rillaboom @ Grassy Seed
 Ability: Grassy Surge
 Level: 66
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grassy Glide
 - Wood Hammer
@@ -2416,6 +2461,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Venusaur @ Venusaurite
 Ability: Overgrow
 Level: 66
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
@@ -2425,6 +2471,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Vileplume @ Black Sludge
 Ability: Effect Spore
 Level: 66
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
@@ -2435,6 +2482,7 @@ Lilligant @ Lum Berry
 Ability: Chlorophyll
 Level: 66
 Tera Type: Grass
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Quiver Dance
 - Giga Drain
@@ -2444,6 +2492,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Florges @ Leftovers
 Ability: Flower Veil
 Level: 66
+Nature: Calm
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Moonblast
 - Wish
@@ -2454,6 +2503,7 @@ Milotic @ Rocky Helmet
 Tera Type: Fairy
 Ability: Marvel Scale
 Level: 66
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Recover
@@ -2554,6 +2604,7 @@ Difficulty: Hard
 Aerodactyl @ Focus Sash
 Ability: Pressure
 Level: 70
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Dual Wingbeat
@@ -2563,6 +2614,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Gyarados @ Wacan Berry
 Ability: Intimidate
 Level: 70
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
 - Waterfall
@@ -2572,6 +2624,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Dragapult @ Choice Specs
 Ability: Infiltrator
 Level: 70
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Draco Meteor
 - Shadow Ball
@@ -2581,6 +2634,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Kingdra @ Scope Lens
 Ability: Sniper
 Level: 70
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Energy
 - Draco Meteor
@@ -2590,6 +2644,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Sceptile @ Sceptilite
 Ability: Unburden
 Level: 70
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leaf Storm
 - Dragon Pulse
@@ -2600,6 +2655,7 @@ Dragonite @ Weakness Policy
 Ability: Multiscale
 Level: 70
 Tera Type: Flying
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
 - Dual Wingbeat
@@ -2624,6 +2680,7 @@ Difficulty: Hard
 Pidgeot @ Pidgeotite
 Ability: Big Pecks
 Level: 70
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hurricane
 - Heat Wave
@@ -2633,6 +2690,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Exeggutor @ Sitrus Berry
 Ability: Chlorophyll
 Level: 70
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Giga Drain
@@ -2643,6 +2701,7 @@ Alakazam @ Focus Sash
 Ability: Magic Guard
 Level: 70
 Tera Type: Psychic
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Shadow Ball
@@ -2652,6 +2711,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Rhyperior @ Weakness Policy
 Ability: Solid Rock
 Level: 70
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Rock Slide
@@ -2661,6 +2721,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Arcanine @ Leftovers
 Ability: Intimidate
 Level: 70
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Extreme Speed
@@ -2670,6 +2731,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Gyarados @ Lum Berry
 Ability: Intimidate
 Level: 70
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
 - Waterfall
@@ -2694,6 +2756,7 @@ Difficulty: Hard
 Indeedee-F @ Psychic Seed
 Ability: Psychic Surge
 Level: 76
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Reflect
@@ -2703,6 +2766,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Alakazam @ Alakazite
 Ability: Trace
 Level: 76
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Shadow Ball
@@ -2712,6 +2776,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Espeon @ Life Orb
 Ability: Magic Bounce
 Level: 76
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Dazzling Gleam
@@ -2721,6 +2786,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Gengar @ Black Sludge
 Ability: Cursed Body
 Level: 76
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Sludge Bomb
@@ -2731,6 +2797,7 @@ Houndoom @ Focus Sash
 Ability: Flash Fire
 Level: 76
 Tera Type: Dark
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Dark Pulse
@@ -2740,6 +2807,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Magnezone @ Assault Vest
 Ability: Magnet Pull
 Level: 76
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 - Flash Cannon
@@ -3194,6 +3262,7 @@ Difficulty: Hard
 Hitmonlee @ Focus Sash
 Ability: Unburden
 Level: 83
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Close Combat
@@ -3203,6 +3272,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Machamp @ Choice Band
 Ability: No Guard
 Level: 83
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dynamic Punch
 - Knock Off
@@ -3212,6 +3282,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Steelix @ Steelixite
 Ability: Sturdy
 Level: 83
+Nature: Careful
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Iron Head
@@ -3222,6 +3293,7 @@ Conkeldurr @ Flame Orb
 Ability: Guts
 Level: 83
 Tera Type: Fighting
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drain Punch
 - Facade
@@ -3231,6 +3303,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Hawlucha @ Sitrus Berry
 Ability: Unburden
 Level: 83
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Acrobatics
 - Close Combat
@@ -3240,6 +3313,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Lucario @ Life Orb
 Ability: Inner Focus
 Level: 83
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Meteor Mash
@@ -3889,6 +3963,7 @@ Mugshot: Green
 Tauros-Paldea Combat @ Choice Scarf
 Ability: Intimidate
 Level: 96
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Double Edge
@@ -3898,6 +3973,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nidoking @ Life Orb
 Ability: Sheer Force
 Level: 96
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earth Power
 - Sludge Wave
@@ -3908,6 +3984,7 @@ Mew @ Leftovers
 Ability: Synchronize
 Level: 96
 Tera Type: Fairy
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Moonblast
 - Aura Sphere
@@ -3917,6 +3994,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Venusaur @ Venusaurite
 Ability: Overgrow
 Level: 96
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
@@ -3926,6 +4004,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Arcanine @ Leftovers
 Ability: Intimidate
 Level: 96
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Extreme Speed
@@ -3935,6 +4014,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Starmie @ Expert Belt
 Ability: Natural Cure
 Level: 96
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Psychic

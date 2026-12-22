@@ -17,12 +17,12 @@ NettuxPure_EventScript_Rival2::
         end
 
 NettuxPure_EventScript_Rival2_M:
-        trainerbattle_single TRAINER_BRENDAN_ROUTE_103_MUDKIP, RustboroCity_Text_OhComeOnBattleMe, RustboroCity_Text_BrendanDefeat, NettuxPure_Gauntlet5_EventScript_Complete
+        trainerbattle_single TRAINER_BRENDAN_RUSTBORO_MUDKIP, RustboroCity_Text_OhComeOnBattleMe, RustboroCity_Text_BrendanDefeat, NettuxPure_Gauntlet5_EventScript_Complete
         msgbox RustboroCity_Text_BrendanDefeat, MSGBOX_DEFAULT
         end
 
 NettuxPure_EventScript_Rival2_F::
-        trainerbattle_single TRAINER_MAY_ROUTE_103_MUDKIP, RustboroCity_Text_OhComeOnBattleMe, RustboroCity_Text_MayDefeat, NettuxPure_Gauntlet5_EventScript_Complete
+        trainerbattle_single TRAINER_MAY_RUSTBORO_MUDKIP, RustboroCity_Text_OhComeOnBattleMe, RustboroCity_Text_MayDefeat, NettuxPure_Gauntlet5_EventScript_Complete
         msgbox RustboroCity_Text_MayDefeat, MSGBOX_DEFAULT
         end
 
